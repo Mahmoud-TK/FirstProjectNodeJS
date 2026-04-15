@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1><u>ALL Articles Page</u></h1>
+    <hr>
+    <div style="background-color: rgb(255, 135, 49); padding: 10px; border-radius: 5px;margin-left: 5px; padding-left: 20px;">
+        <% for(let article of allArticles) { %>
+        
+        <h1><%= article.title %></h1>
+        <h5><%= article.body %> </h5>
+        <h6>Number Of Likes: <%= article.numOfLikes %></h6>
+        <hr>
+        <% } %>
+        
+    </div>
+
+</body>
+</html>
